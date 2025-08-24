@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer</title>
+
+    <!-- Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <header>
+        <div class="nav-upper">
+            <h2>Movie Explorer</h2>
+            <form action="#">
+                <input type="search" placeholder="search">
+                <button>
+                    <i class="fa-solid fa-magnifying-glass" style="color: #FFD43B;"></i>
+                </button>
+            </form>
+        </div>
+        <div class="nav-bottom">
+            <select name="dropdown" id="dropdown">
+                <option value="Popular">Popular</option>
+                <option value="Top Rated">Top Rated</option>
+                <option value="Upcoming">Upcoming</option>
+            </select>
+        </div>
+    </header>
+
+    <main>
+        <div class="movie-box">
+            <div class="movie-box-img">
+                <img src="" alt="Movie image">
+            </div>
+            <h4>Movie Name</h4>
+        </div>
+    </main>
+    <aside>
+        <div class="movie-detail">
+            <div class="movie-detail-container">
+                <div class="movie-detail-box1">
+                    <div class="movie-detail-img"></div>
+                    <p class="heading">Release date:</p>
+                    <h5>July 16, 2008</h5>
+                    <p class="heading"></p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star" style="color: #e19f0e;"></i>
+                        <h5>9.0</h5>
+                    </div>
+                </div>
+
+                <div class="movie-detail-box2">
+                    <h3>The Dark Knight</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam reiciendis earum magni, ut aliquid quas harum illo hic dignissimos similique alias culpa deleniti maiores cumque error modi voluptates exercitationem corrupti.</p>
+                </div>
+            </div>
+
+            <div class="movie-button-container">
+                <button>Watch Trailer</button>
+            </div>
+        </div>
+    </aside>
+</body>
+</html>
